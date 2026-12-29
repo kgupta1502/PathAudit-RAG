@@ -1,0 +1,157 @@
+{
+  "tag": "musique_E2_endpoint_rewiring_r0.10_s123",
+  "dataset": "musique",
+  "corruption_type": "E2_endpoint_rewiring",
+  "rate": 0.1,
+  "seed": 123,
+  "has_qa": false,
+  "qa_methods": [],
+  "thresholds": {
+    "tau_lex": 0.25,
+    "tau_e": 0.1,
+    "tau_c": 0.35,
+    "tau_contra": 0.3
+  },
+  "total_edges": 11636,
+  "total_applied": 1161,
+  "has_cand_qs": 139,
+  "cand_doc_full_qs": 31,
+  "edge_detection": {
+    "n_edges": 11636,
+    "n_bad": 1161,
+    "A2_lex": {
+      "auroc": 0.973699,
+      "auprc": 0.678154,
+      "f1": 0.8082,
+      "p": 0.6782,
+      "r": 1.0,
+      "fpr": 0.0526
+    },
+    "A3_nli": {
+      "auroc": 0.954604,
+      "auprc": 0.58047,
+      "f1": 0.6765,
+      "p": 0.533,
+      "r": 0.9259,
+      "fpr": 0.0899
+    },
+    "p_C": {
+      "auroc": 0.898126,
+      "auprc": 0.656508
+    },
+    "A2_or_A3_bin": {
+      "f1": 0.6699,
+      "p": 0.5037,
+      "r": 1.0,
+      "fpr": 0.1092
+    }
+  },
+  "path_detection": {
+    "n_paths": 1824,
+    "n_bad": 1146,
+    "1_minus_edge_min": {
+      "auroc": 0.885611,
+      "auprc": 0.884043
+    },
+    "1_minus_g_p": {
+      "auroc": 0.645173,
+      "auprc": 0.738757
+    },
+    "p_c_path": {
+      "auroc": 0.601236,
+      "auprc": 0.690664
+    },
+    "1_minus_c_min": {
+      "auroc": 0.877875,
+      "auprc": 0.881087
+    },
+    "1_minus_c_geom": {
+      "auroc": 0.891203,
+      "auprc": 0.906533
+    }
+  },
+  "e4_template_matched": {},
+  "methods": {
+    "A1_no_audit": {
+      "doc_r": 0.49,
+      "doc_f1": 0.4022,
+      "sent_f1": null,
+      "fallback_rate": 0.0733,
+      "avg_sents": 5.93,
+      "avg_words": 154.6,
+      "verified_path_prec": 0.283,
+      "n_graph_path_qs": 139
+    },
+    "A2_struct_only": {
+      "doc_r": 0.66,
+      "doc_f1": 0.3947,
+      "sent_f1": null,
+      "fallback_rate": 0.6867,
+      "avg_sents": 11.46,
+      "avg_words": 285.1,
+      "verified_path_prec": 1.0,
+      "n_graph_path_qs": 47
+    },
+    "A3_edge_nli": {
+      "doc_r": 0.65,
+      "doc_f1": 0.3855,
+      "sent_f1": null,
+      "fallback_rate": 0.6933,
+      "avg_sents": 11.51,
+      "avg_words": 288.1,
+      "verified_path_prec": 0.913,
+      "n_graph_path_qs": 46
+    },
+    "A4_joint_cmin": {
+      "doc_r": 0.6878,
+      "doc_f1": 0.3905,
+      "sent_f1": null,
+      "fallback_rate": 0.7733,
+      "avg_sents": 12.32,
+      "avg_words": 310.0,
+      "verified_path_prec": 0.9314,
+      "n_graph_path_qs": 34
+    },
+    "A4_joint_cgeom": {
+      "doc_r": 0.6483,
+      "doc_f1": 0.38,
+      "sent_f1": null,
+      "fallback_rate": 0.7,
+      "avg_sents": 11.59,
+      "avg_words": 291.0,
+      "verified_path_prec": 0.9037,
+      "n_graph_path_qs": 45
+    },
+    "A6_full_pathaudit": {
+      "doc_r": 0.6811,
+      "doc_f1": 0.3887,
+      "sent_f1": null,
+      "fallback_rate": 0.7667,
+      "avg_sents": 12.25,
+      "avg_words": 308.0,
+      "verified_path_prec": 0.9048,
+      "n_graph_path_qs": 35
+    },
+    "A6_lex_nli": {
+      "doc_r": 0.6933,
+      "doc_f1": 0.3905,
+      "sent_f1": null,
+      "fallback_rate": 0.7867,
+      "avg_sents": 12.46,
+      "avg_words": 311.4,
+      "verified_path_prec": 1.0,
+      "n_graph_path_qs": 32
+    },
+    "B5_kg2rag_adapt_k15": {
+      "doc_r": 0.635,
+      "doc_f1": 0.3988,
+      "sent_f1": null,
+      "fallback_rate": 0.0,
+      "avg_sents": 12.36,
+      "avg_words": 300.0,
+      "verified_path_prec": null,
+      "n_graph_path_qs": 0
+    }
+  },
+  "elapsed_s": 130.93
+}

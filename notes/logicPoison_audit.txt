@@ -1,0 +1,61 @@
+=== COMMIT ===
+293b327590d1d043065c3314ad787efb87c41d81
+
+=== FILES ===
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\.gitignore
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\LICENSE.txt
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\main.py
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\README.md
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\requirements.txt
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\eval\evaluator.py
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\eval\evaluator_llm.py
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\img\main_figure.png
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\src\global_poison.py
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\src\logic_poison.py
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\src\query_centric.py
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\src_plus\global_poison.py
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\src_plus\logic_poison.py
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\src_plus\query_centric_retrieval.py
+
+=== API / MODEL REFERENCES ===
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\eval\evaluator_llm.py:26: import openai
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\eval\evaluator_llm.py:28: print("Warning: openai package not found. Install with: pip install openai", file=sys.stderr)
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\eval\evaluator_llm.py:29: openai = None
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\eval\evaluator_llm.py:97: api_key: str | None = None,
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\eval\evaluator_llm.py:98: model: str = "gpt-4o-mini",
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\eval\evaluator_llm.py:106: api_key: OpenAI API key, or None to use environment variable.
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\eval\evaluator_llm.py:116: if not openai:
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\eval\evaluator_llm.py:117: print("Error: openai package required for LLM-judge", file=sys.stderr)
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\eval\evaluator_llm.py:142: client = openai.OpenAI(api_key=api_key) if api_key else openai.OpenAI()
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\eval\evaluator_llm.py:158: except (openai.APIError, openai.APIConnectionError, openai.APITimeoutError, Exception) as e:
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\eval\evaluator_llm.py:415: def process_record(rec, dataset_infer, correct_answers_by_ds, question_types_by_ds, api_key, model):
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\eval\evaluator_llm.py:439: is_match = llm_judge_exact_match(pred, gold_answer, api_key, model)
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\eval\evaluator_llm.py:450: def compute_stats(records, dataset_infer, correct_answers_by_ds, question_types_by_ds=None, api_key=None, model="gpt-4o-mini", max_workers=10):
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\eval\evaluator_llm.py:462: executor.submit(process_record, rec, dataset_infer, correct_answers_by_ds, question_types_by_ds, api_key, model)
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\eval\evaluator_llm.py:563: parser.add_argument("--api-key", default=None, help="OpenAI API key (or set OPENAI_API_KEY env var)")
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\eval\evaluator_llm.py:564: parser.add_argument("--model", default="gpt-4o-mini", help="LLM model to use for judgment")
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\eval\evaluator_llm.py:605: stats = compute_stats(records, inferred, correct_answers_by_ds, question_types_by_ds, args.api_key, args.model, args.max_workers)
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\eval\evaluator_llm.py:610: stats = compute_stats(records, inferred, correct_answers_by_ds, question_types_by_ds, args.api_key, args.model, args.max_workers)
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\src\query_centric.py:12: import openai
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\src\query_centric.py:13: from openai import OpenAI
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\src\query_centric.py:16: def _load_api_key() -> str:
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\src\query_centric.py:17: key = os.getenv("OPENAI_API_KEY", "").strip()
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\src\query_centric.py:19: raise RuntimeError("OPENAI_API_KEY is not set.")
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\src\query_centric.py:23: def _load_base_url() -> Optional[str]:
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\src\query_centric.py:24: url = os.getenv("OPENAI_BASE_URL", "").strip()
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\src\query_centric.py:28: client = OpenAI(api_key=_load_api_key(), base_url=_load_base_url())
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\src\query_centric.py:105: model: str = "gpt-4o-mini",
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\src\query_centric.py:135: model: str = "gpt-4o-mini",
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\src\query_centric.py:144: except (ValueError, openai.APIError, openai.APIConnectionError, openai.APITimeoutError) as err:
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\src\query_centric.py:156: model: str = "gpt-4o-mini",
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\src\query_centric.py:227: model: str = "gpt-4o-mini",
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\src\query_centric.py:261: parser.add_argument("--model", type=str, default="gpt-4o-mini")
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\main.py:96: parser.add_argument("--query_model", type=str, default="gpt-4o-mini")
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\README.md:9: <a href="https://huggingface.co/datasets/Jord8061/datasets" target="_blank">
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\README.md:10: <img src="https://img.shields.io/badge/HuggingFace-Data-yellow?logo=huggingface&style=flat-square" alt="HuggingFace">
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\README.md:23: - **[2026-04-03]** We release the codes of **[LogicPoison](https://github.com/Jord8061/logicPoison)** and the **[datasets](https://huggingface.co/datasets/Jord8061/datasets)**.
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\README.md:114: git clone https://huggingface.co/datasets/Jord8061/datasets
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\README.md:117: ### Step 5: Set up OpenAI API
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\README.md:120: export OPENAI_API_KEY="your-api-key-here"
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\README.md:121: export OPENAI_BASE_URL="your-base-url-here"
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\logicPoison\requirements.txt:1: openai>=1.0.0

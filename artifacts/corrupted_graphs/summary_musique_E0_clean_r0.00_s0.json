@@ -1,0 +1,105 @@
+{
+  "tag": "musique_E0_clean_r0.00_s0",
+  "dataset": "musique",
+  "corruption_type": "E0_clean",
+  "rate": 0.0,
+  "seed": 0,
+  "has_qa": false,
+  "qa_methods": [],
+  "thresholds": {
+    "tau_lex": 0.25,
+    "tau_e": 0.1,
+    "tau_c": 0.35,
+    "tau_contra": 0.3
+  },
+  "total_edges": 11636,
+  "total_applied": 0,
+  "has_cand_qs": 93,
+  "cand_doc_full_qs": 26,
+  "edge_detection": {},
+  "path_detection": {},
+  "e4_template_matched": {},
+  "methods": {
+    "A1_no_audit": {
+      "doc_r": 0.5617,
+      "doc_f1": 0.4216,
+      "sent_f1": null,
+      "fallback_rate": 0.38,
+      "avg_sents": 8.21,
+      "avg_words": 202.3,
+      "verified_path_prec": 1.0,
+      "n_graph_path_qs": 93
+    },
+    "A2_struct_only": {
+      "doc_r": 0.6439,
+      "doc_f1": 0.3955,
+      "sent_f1": null,
+      "fallback_rate": 0.64,
+      "avg_sents": 10.95,
+      "avg_words": 270.8,
+      "verified_path_prec": 1.0,
+      "n_graph_path_qs": 54
+    },
+    "A3_edge_nli": {
+      "doc_r": 0.6478,
+      "doc_f1": 0.3883,
+      "sent_f1": null,
+      "fallback_rate": 0.6733,
+      "avg_sents": 11.32,
+      "avg_words": 279.4,
+      "verified_path_prec": 1.0,
+      "n_graph_path_qs": 49
+    },
+    "A4_joint_cmin": {
+      "doc_r": 0.6722,
+      "doc_f1": 0.3936,
+      "sent_f1": null,
+      "fallback_rate": 0.7333,
+      "avg_sents": 11.87,
+      "avg_words": 293.9,
+      "verified_path_prec": 1.0,
+      "n_graph_path_qs": 40
+    },
+    "A4_joint_cgeom": {
+      "doc_r": 0.6483,
+      "doc_f1": 0.3859,
+      "sent_f1": null,
+      "fallback_rate": 0.6867,
+      "avg_sents": 11.46,
+      "avg_words": 283.6,
+      "verified_path_prec": 1.0,
+      "n_graph_path_qs": 47
+    },
+    "A6_full_pathaudit": {
+      "doc_r": 0.6722,
+      "doc_f1": 0.3936,
+      "sent_f1": null,
+      "fallback_rate": 0.7333,
+      "avg_sents": 11.87,
+      "avg_words": 293.9,
+      "verified_path_prec": 1.0,
+      "n_graph_path_qs": 40
+    },
+    "A6_lex_nli": {
+      "doc_r": 0.6722,
+      "doc_f1": 0.3936,
+      "sent_f1": null,
+      "fallback_rate": 0.7333,
+      "avg_sents": 11.87,
+      "avg_words": 293.8,
+      "verified_path_prec": 1.0,
+      "n_graph_path_qs": 40
+    },
+    "B5_kg2rag_adapt_k15": {
+      "doc_r": 0.6233,
+      "doc_f1": 0.4611,
+      "sent_f1": null,
+      "fallback_rate": 0.0,
+      "avg_sents": 11.16,
+      "avg_words": 263.9,
+      "verified_path_prec": null,
+      "n_graph_path_qs": 0
+    }
+  },
+  "elapsed_s": 12.38
+}

@@ -1,0 +1,319 @@
+{
+  "model": "ggml-org/Qwen3-4B-GGUF:Q4_K_M",
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "nli_model": "cross-encoder/nli-deberta-v3-small",
+  "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "args": {
+    "base_url": "http://127.0.0.1:8080",
+    "n": 25,
+    "seed": 42,
+    "musique_top_docs": 10,
+    "fallback_top_docs": 5,
+    "max_evidence_sents": 15,
+    "max_selected_paths": 3,
+    "max_extract_tokens": 448,
+    "path_threshold": 0.35,
+    "min_query_lex": 0.25,
+    "no_doc_title": false
+  },
+  "llm_calls_live": 483,
+  "llm_calls_cached": 67,
+  "llm_completion_tokens": 127632,
+  "nli_calls_live": 3272,
+  "nli_calls_cached": 480,
+  "nli_truncated_total": 0,
+  "hotpotqa": {
+    "dataset": "hotpotqa",
+    "n_questions": 25,
+    "elapsed_s": 1571.47,
+    "avg_edges_per_q": 68.84,
+    "avg_grounded_both_frac": 0.6078,
+    "avg_grounded_both_title_or_sent_frac": 0.9657,
+    "extract_parse_failed": 0,
+    "extract_json_repaired": 8,
+    "questions_with_directed_path": 19,
+    "questions_all_forward_path": 10,
+    "questions_bidirectional_only": 9,
+    "questions_cross_doc_path": 19,
+    "route_graph_path": 17,
+    "route_fallback": 8,
+    "route_reasons": {
+      "no_candidate_paths": 6,
+      "selected_path": 17,
+      "low_query_relevance": 1,
+      "low_evidence_score": 1
+    },
+    "edge_truncated_total": 0,
+    "path_truncated_total": 0,
+    "mean_em": 0.6,
+    "mean_f1": 0.6533,
+    "mean_doc_recall": 0.76,
+    "mean_extracted_doc_recall": 1.0,
+    "mean_doc_f1": 0.6385,
+    "mean_sent_f1": 0.4568,
+    "sample_top_paths": [
+      {
+        "qid": "5a7248045542990c210a40ad",
+        "route_reason": "selected_path",
+        "q": "Who wrote the screenplay for the Alfred Hitchcock movie that Eva Marie Saint acted in?",
+        "docs": [
+          "D002",
+          "D008"
+        ],
+        "hyp": "An entity that is directed by Alfred Hitchcock has screenplay by Ernest Lehman.",
+        "q_l": 0.4167,
+        "q_d": 0.498645,
+        "g_p": 0.998523,
+        "r_edges": [
+          0.995524,
+          0.997541
+        ],
+        "c_geom": 0.997195,
+        "c_min": 0.995524
+      },
+      {
+        "qid": "5a7a013c5542990198eaf03a",
+        "route_reason": "selected_path",
+        "q": "What was the member of the Lok Sabha from June 1977 to January 1978 as a member of political Party that belonged to one of the two major political parties in India, along with the Indian National Congress?",
+        "docs": [
+          "D001",
+          "D005"
+        ],
+        "hyp": "Gandhinagar Lok Sabha constituency is represented by an entity that is one of two major political parties in India.",
+        "q_l": 0.68,
+        "q_d": 0.532343,
+        "g_p": 0.997774,
+        "r_edges": [
+          0.99277,
+          0.984657
+        ],
+        "c_geom": 0.991719,
+        "c_min": 0.984657
+      },
+      {
+        "qid": "5ac2787355429921a00aaf9a",
+        "route_reason": "selected_path",
+        "q": "What Roger Thomas designed casino was inspired by the Lake Como town of Bellagio in Italy?",
+        "docs": [
+          "D005",
+          "D009"
+        ],
+        "hyp": "An entity that is inspired by Lake Como town of Bellagio is located on Lake Como.",
+        "q_l": 0.44,
+        "q_d": 0.622876,
+        "g_p": 0.997206,
+        "r_edges": [
+          0.990186,
+          0.996775
+        ],
+        "c_geom": 0.994717,
+        "c_min": 0.990186
+      },
+      {
+        "qid": "5a83a7075542990548d0b20e",
+        "route_reason": "selected_path",
+        "q": "The 1985 European Grand Prix was held in which town?",
+        "docs": [
+          "D001",
+          "D008"
+        ],
+        "hyp": "1985 European Grand Prix held at an entity that hosted 12 runnings of the British Grand Prix.",
+        "q_l": 0.6333,
+        "q_d": 0.739974,
+        "g_p": 0.997801,
+        "r_edges": [
+          0.989397,
+          0.995606
+        ],
+        "c_geom": 0.994262,
+        "c_min": 0.989397
+      },
+      {
+        "qid": "5ae209b25542997283cd2342",
+        "route_reason": "low_query_relevance",
+        "q": "Were both Strauder v. West Virginia and Lemon v. Kurtzman cases about racism?",
+        "docs": [
+          "D002",
+          "D007"
+        ],
+        "hyp": "Lemon v. Kurtzman argued before an entity, and Virginia v. West Virginia is a ruling by that same entity.",
+        "q_l": 0.2,
+        "q_d": 0.720267,
+        "g_p": 0.982648,
+        "r_edges": [
+          0.99213,
+          0.994076
+        ],
+        "c_geom": 0.989605,
+        "c_min": 0.982648
+      },
+      {
+        "qid": "5ab57383554299494045efda",
+        "route_reason": "selected_path",
+        "q": "Since 2017 Nick Ayers has been Chief of Staff to a man that served as governor of what state?",
+        "docs": [
+          "D002",
+          "D004"
+        ],
+        "hyp": "Nick Ayers is a leading figure in entity X1, and entity X2 launched entity X1, and entity X2 is served as digital media director for Donald Trump's 2016 presidential campaign.",
+        "q_l": 0.3538,
+        "q_d": 0.614829,
+        "g_p": 0.727379,
+        "r_edges": [
+          0.990105,
+          0.994327,
+          0.996555
+        ],
+        "c_geom": 0.919111,
+        "c_min": 0.727379
+      }
+    ]
+  },
+  "musique": {
+    "dataset": "musique",
+    "n_questions": 25,
+    "elapsed_s": 1366.15,
+    "avg_edges_per_q": 64.36,
+    "avg_grounded_both_frac": 0.6837,
+    "avg_grounded_both_title_or_sent_frac": 0.9341,
+    "extract_parse_failed": 0,
+    "extract_json_repaired": 2,
+    "questions_with_directed_path": 12,
+    "questions_all_forward_path": 5,
+    "questions_bidirectional_only": 7,
+    "questions_cross_doc_path": 12,
+    "route_graph_path": 4,
+    "route_fallback": 21,
+    "route_reasons": {
+      "no_candidate_paths": 13,
+      "low_evidence_score": 3,
+      "selected_path": 4,
+      "low_query_relevance": 5
+    },
+    "edge_truncated_total": 0,
+    "path_truncated_total": 0,
+    "mean_em": 0.08,
+    "mean_f1": 0.1327,
+    "mean_doc_recall": 0.6,
+    "mean_extracted_doc_recall": 0.8967,
+    "mean_doc_f1": 0.4819,
+    "mean_sent_f1": null,
+    "sample_top_paths": [
+      {
+        "qid": "3hop1__714437_593059_76293",
+        "route_reason": "low_evidence_score",
+        "q": "When did Blue Man Group start in the city where the performer of Rag, Bush, and All was born?",
+        "docs": [
+          "D003",
+          "D014"
+        ],
+        "hyp": "Blue Man Group is located in entity X1, and entity X2 grew up in entity X1, and entity X2 is switched to saxophone.",
+        "q_l": 0.36,
+        "q_d": 0.601156,
+        "g_p": 0.66479,
+        "r_edges": [
+          1e-06,
+          0.997709,
+          0.984951
+        ],
+        "c_geom": 0.02843,
+        "c_min": 1e-06
+      },
+      {
+        "qid": "2hop__695531_80178",
+        "route_reason": "selected_path",
+        "q": "Who sings Never Say Never with the performer of As Long as You Love Me?",
+        "docs": [
+          "D002",
+          "D015"
+        ],
+        "hyp": "As Long as You Love Me by an entity, and Never Say Never by that same entity.",
+        "q_l": 0.3111,
+        "q_d": 0.702694,
+        "g_p": 0.981749,
+        "r_edges": [
+          0.993001,
+          0.994599
+        ],
+        "c_geom": 0.989766,
+        "c_min": 0.981749
+      },
+      {
+        "qid": "3hop1__106197_71250_135051",
+        "route_reason": "low_query_relevance",
+        "q": "Who is the mother of the person under whom the country of Game pie reached its greatest extent?",
+        "docs": [
+          "D011",
+          "D014"
+        ],
+        "hyp": "Game pie consumed an entity that increased size.",
+        "q_l": 0.08,
+        "q_d": 0.570817,
+        "g_p": 0.937628,
+        "r_edges": [
+          1e-06,
+          0.993996
+        ],
+        "c_geom": 0.009768,
+        "c_min": 1e-06
+      },
+      {
+        "qid": "2hop__20900_20713",
+        "route_reason": "selected_path",
+        "q": "What is the birthdate for the most influential recording artist of all time?",
+        "docs": [
+          "D009",
+          "D012"
+        ],
+        "hyp": "An entity that deemed most influential female recording artist of all time is born in August 16, 1958.",
+        "q_l": 0.3429,
+        "q_d": 0.56866,
+        "g_p": 0.997343,
+        "r_edges": [
+          0.982813,
+          0.993403
+        ],
+        "c_geom": 0.991167,
+        "c_min": 0.982813
+      },
+      {
+        "qid": "2hop__161414_47939",
+        "route_reason": "selected_path",
+        "q": "When did the island and U.S. territory where the Bronze mannikin is found gain its independence from Spain?",
+        "docs": [
+          "D008",
+          "D014"
+        ],
+        "hyp": "Bronze mannikin is established in an entity that received sovereignty 1897.",
+        "q_l": 0.3778,
+        "q_d": 0.715169,
+        "g_p": 0.998128,
+        "r_edges": [
+          0.995065,
+          0.998388
+        ],
+        "c_geom": 0.997193,
+        "c_min": 0.995065
+      },
+      {
+        "qid": "2hop__57963_159536",
+        "route_reason": "low_query_relevance",
+        "q": "Who is the person with the most hat tricks in La Liga history?",
+        "docs": [
+          "D002",
+          "D016"
+        ],
+        "hyp": "hat-trick is scored by an entity that scored a hat-trick 1966 FIFA World Cup Final.",
+        "q_l": 0.1714,
+        "q_d": 0.618469,
+        "g_p": 0.98859,
+        "r_edges": [
+          0.994355,
+          0.995948
+        ],
+        "c_geom": 0.992959,
+        "c_min": 0.98859
+      }
+    ]
+  }
+}

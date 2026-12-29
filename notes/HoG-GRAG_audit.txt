@@ -1,0 +1,53 @@
+=== COMMIT ===
+b3197f5cb03b161ce4d29365ab73f1b3ed3adb02
+
+=== FILES ===
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\README.md
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\requirements.txt
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Baselines\Perplexity_based.py
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Baselines\Query_Paraphrasing.py
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Figures\overview.jpg
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Prompts\Question Paraphrasing.md
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Prompts\Response Evaluation.md
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Src\detection.py
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Src\evaluation.py
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Src\repairer.py
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Src\trace_analysis.py
+
+=== API / MODEL REFERENCES ===
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Baselines\Perplexity_based.py:4: from openai import OpenAI
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Baselines\Perplexity_based.py:11: client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Baselines\Perplexity_based.py:40: model: str = "gpt-3.5-turbo-instruct"
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Baselines\Query_Paraphrasing.py:2: from openai import OpenAI
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Baselines\Query_Paraphrasing.py:6: my_api_key = os.getenv("OPENAI_KEY")
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Baselines\Query_Paraphrasing.py:7: client = OpenAI(api_key=my_api_key)
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Baselines\Query_Paraphrasing.py:26: model: str = "gpt-5-mini"
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Src\detection.py:6: from openai import OpenAI
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Src\detection.py:13: my_api_key = os.getenv("OPENAI_KEY")
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Src\detection.py:14: client = OpenAI(api_key=my_api_key)
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Src\detection.py:87: model="gpt-5-mini",
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Src\evaluation.py:5: from openai import OpenAI
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Src\evaluation.py:156: def judge_QA_with_llm(input_csv, output_csv, prompt_md_path, model_name="gpt-5-mini"):
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Src\repairer.py:6: from openai import OpenAI
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Src\repairer.py:22: my_api_key = os.getenv("OPENAI_KEY")
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Src\repairer.py:23: client = OpenAI(api_key=my_api_key)
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Src\repairer.py:167: model="gpt-5-mini",
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Src\repairer.py:621: from sentence_transformers import SentenceTransformer
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Src\repairer.py:627: def _embed_openai(
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Src\repairer.py:645: def _embed_query_openai(q: str, model: str) -> np.ndarray:
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Src\repairer.py:666: qv = _embed_query_openai(q, model=kg_index.model_name)
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Src\repairer.py:705: model_name: str = "sentence-transformers/all-MiniLM-L6-v2",
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Src\repairer.py:743: ent_emb = _embed_openai(ent_text, model=model_name, batch_size=batch_size)
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\Src\repairer.py:744: rel_emb = _embed_openai(rel_text, model=model_name, batch_size=batch_size)
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\requirements.txt:12: azure-common==1.1.28
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\requirements.txt:13: azure-core==1.35.1
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\requirements.txt:14: azure-cosmos==4.9.0
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\requirements.txt:15: azure-identity==1.25.0
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\requirements.txt:16: azure-search-documents==11.5.3
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\requirements.txt:17: azure-storage-blob==12.26.0
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\requirements.txt:41: frozenlist==1.8.0
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\requirements.txt:51: huggingface-hub==0.35.3
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\requirements.txt:85: ollama==0.6.0
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\requirements.txt:86: openai==1.108.1
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\requirements.txt:117: sentence-transformers==5.2.0
+E:\VS CODE\Vs Code\PathAudit-RAG\reference_repos\HoG-GRAG\requirements.txt:137: transformers==4.56.2

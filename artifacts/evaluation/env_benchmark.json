@@ -1,0 +1,76 @@
+{
+  "python": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cpu_count": 16,
+  "torch_version": "2.16.0+cpu",
+  "cuda_available_in_torch": false,
+  "ram": {
+    "total_gb": 15.71,
+    "avail_gb": 3.02
+  },
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU, 6141 MiB, 3097 MiB, 2824 MiB",
+  "nli": {
+    "model": "cross-encoder/nli-deberta-v3-small",
+    "load_s": 5.93,
+    "id2label": {
+      "0": "contradiction",
+      "1": "entailment",
+      "2": "neutral"
+    },
+    "max_position_embeddings": 512,
+    "sanity": [
+      {
+        "contradiction": 0.0004,
+        "entailment": 0.9955,
+        "neutral": 0.0041
+      },
+      {
+        "contradiction": 0.9958,
+        "entailment": 0.0033,
+        "neutral": 0.0009
+      },
+      {
+        "contradiction": 0.0016,
+        "entailment": 0.0002,
+        "neutral": 0.9981
+      },
+      {
+        "contradiction": 0.0086,
+        "entailment": 0.9877,
+        "neutral": 0.0038
+      }
+    ],
+    "ms_per_pair_bs1": 85.36,
+    "ms_per_pair_bs8": 32.6
+  },
+  "embeddings": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "load_s": 1.77,
+    "dim": 384,
+    "max_seq_length": 256,
+    "sentences_per_s": 128.1
+  },
+  "llm_server": {
+    "reachable": true,
+    "model_id": "ggml-org/Qwen3-4B-GGUF:Q4_K_M",
+    "n_paragraphs": 5,
+    "avg_s_per_para": 8.46,
+    "gen_tok_per_s": 52.7,
+    "json_parse_ok": 2,
+    "valid_sid_triples": 8,
+    "total_triples": 8,
+    "saw_think_tags": 0,
+    "est_hours_full_30p": {
+      "N=25_full_30p": 1.76,
+      "N=100_full_30p": 7.05,
+      "N=200_full_30p": 14.1,
+      "N=500_full_30p": 35.25
+    },
+    "est_hours_capped_20p": {
+      "N=25_top10_20p": 1.17,
+      "N=100_top10_20p": 4.7,
+      "N=200_top10_20p": 9.4,
+      "N=500_top10_20p": 23.5
+    }
+  }
+}

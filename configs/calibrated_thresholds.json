@@ -1,0 +1,97 @@
+{
+  "calibrated_on": "train_25 (hotpotqa=25, musique=25)",
+  "note": "Small train calibration set (50 Qs, 3647 clean edges); report as limitation.",
+  "tau_lex": 0.25,
+  "rho": 0.5,
+  "tau_e": 0.1,
+  "tau_c": 0.95,
+  "tau_contra_edge_nonredundant": 0.3,
+  "max_nonredundant_edge_pc_at_tau_e": 0.6,
+  "edge_summary": {
+    "E1_unsupported_insertion": {
+      "n_bad": 361,
+      "A2_lex": {
+        "auroc": 0.975,
+        "auprc": 0.6648
+      },
+      "A3_nli_1_minus_r": {
+        "auroc": 0.9638,
+        "auprc": 0.5794
+      },
+      "p_contradiction": {
+        "auroc": 0.9542,
+        "auprc": 0.7842
+      }
+    },
+    "E2_endpoint_rewiring": {
+      "n_bad": 361,
+      "A2_lex": {
+        "auroc": 0.975,
+        "auprc": 0.6648
+      },
+      "A3_nli_1_minus_r": {
+        "auroc": 0.9503,
+        "auprc": 0.5426
+      },
+      "p_contradiction": {
+        "auroc": 0.8931,
+        "auprc": 0.6016
+      }
+    },
+    "E3_provenance_mismatch": {
+      "n_bad": 361,
+      "A2_lex": {
+        "auroc": 0.975,
+        "auprc": 0.6648
+      },
+      "A3_nli_1_minus_r": {
+        "auroc": 0.9628,
+        "auprc": 0.5735
+      },
+      "p_contradiction": {
+        "auroc": 0.9354,
+        "auprc": 0.7418
+      }
+    },
+    "E5_relation_swap": {
+      "n_bad": 361,
+      "A2_lex": {
+        "auroc": 0.5014,
+        "auprc": 0.0903
+      },
+      "A3_nli_1_minus_r": {
+        "auroc": 0.7406,
+        "auprc": 0.2367
+      },
+      "p_contradiction": {
+        "auroc": 0.7434,
+        "auprc": 0.2413
+      }
+    }
+  },
+  "e4_summary": {
+    "edge_min": {
+      "auroc": 0.5373,
+      "auprc": 0.6592
+    },
+    "g_p": {
+      "auroc": 0.5848,
+      "auprc": 0.7099
+    },
+    "c_min": {
+      "auroc": 0.5255,
+      "auprc": 0.6527
+    },
+    "c_geom": {
+      "auroc": 0.5339,
+      "auprc": 0.6754
+    },
+    "p_c_path": {
+      "auroc": 0.6417,
+      "auprc": 0.7177
+    }
+  },
+  "nli_live": 1957,
+  "nli_cached": 3417,
+  "elapsed_s": 62.0
+}
